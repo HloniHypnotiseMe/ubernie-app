@@ -1,0 +1,8 @@
+{
+  "builder": "C6 Universal App Builder",
+  "version": "0.1.0",
+  "source_url": "https://ubernie.co.za",
+  "target": "android-capacitor-wrapper",
+  "status": "SCAFFOLD_ONLY_NOT_BUILT",
+  "requires_device_qa": true
+}

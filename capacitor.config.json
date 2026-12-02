@@ -1,0 +1,12 @@
+{
+  "appId": "co.za.ubernie.app",
+  "appName": "Ubernie",
+  "webDir": "www",
+  "server": {
+    "url": "https://ubernie.co.za",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
