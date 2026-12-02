@@ -17,8 +17,6 @@ jobs:
           java-version: 17
       - name: Install deps
         run: npm install
-      - name: Build web
-        run: npm run build
       - name: Add Android
         run: |
           if [ ! -d android ]; then npx cap add android; fi
